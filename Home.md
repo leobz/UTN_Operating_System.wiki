@@ -1,6 +1,6 @@
 Bienvenid@ a la wiki de SO-UNIX-Delibird!
 
-Este repositorio está compuesto por 4 microservicios/procesos escritos en en lenguaje C.   
+Este repositorio está compuesto por 4 microservicios/procesos escritos en lenguaje C.   
 A continuación se lista la documentación de cada uno de estos servicios:
 
 - [Broker de Mensajería](https://github.com/leobz/SO-UNIX-Delibird/wiki/Broker-de-Mensajer%C3%ADa)
